@@ -11,6 +11,7 @@ A few of the emulators that support CHD files include:
 
 - [Duckstation](https://www.duckstation.org) (PS1)
 - [PCSX2](https://pcsx2.net) (PS2)
+- [RPCS3](https://rpcs3.net) (PS3)
 - [PPSSPP](https://www.ppsspp.org) (PSP)
 - [Flycast](https://github.com/flyinghead/flycast) (Dreamcast)
 
@@ -18,4 +19,4 @@ It is especially useful for PlayStation 1 games, as the ISO format is incompatib
 > [!NOTE]
 > Currently the CHD conversion may lose track data for games that have [more than two audio tracks](https://github.com/mamedev/mame/issues/10308).<br>
 > This should be fixed in future chdman updates<br>
-> Until it is fixed the best format for PS1 games is BIN/CUE
+> The issue only affects a handful of games, but until it is fixed the best format for PS1 games is BIN/CUE
