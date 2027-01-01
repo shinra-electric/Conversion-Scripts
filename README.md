@@ -17,6 +17,6 @@ A few of the emulators that support CHD files include:
 
 It is especially useful for PlayStation 1 games, as the ISO format is incompatible with many games that have multiple tracks. 
 > [!NOTE]
-> Currently the CHD conversion may lose track data for games that have [more than two audio tracks](https://github.com/mamedev/mame/issues/10308).<br>
+> Currently the CHD conversion may lose track data for CD games that have [multiple audio tracks](https://github.com/mamedev/mame/issues/10308).<br>
 > This should be fixed in future chdman updates<br>
 > The issue only affects a handful of games, but until it is fixed the best format for PS1 games is BIN/CUE
