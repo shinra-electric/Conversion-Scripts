@@ -13,10 +13,11 @@ A few of the emulators that support CHD files include:
 - [PCSX2](https://pcsx2.net) (PS2)
 - [RPCS3](https://rpcs3.net) (PS3)
 - [PPSSPP](https://www.ppsspp.org) (PSP)
+- [Ymir](https://github.com/ymir-emu/Ymir) (Sega Saturn)
 - [Flycast](https://github.com/flyinghead/flycast) (Dreamcast)
 
 It is especially useful for PlayStation 1 games, as the ISO format is incompatible with many games that have multiple tracks. 
 > [!NOTE]
 > Currently the CHD conversion may lose track data for CD games that have [multiple audio tracks](https://github.com/mamedev/mame/issues/10308).<br>
 > This should be fixed in future chdman updates<br>
-> The issue only affects a handful of games, but until it is fixed the best format for PS1 games is BIN/CUE
+> The issue only affects a small number of games, but until it is fixed the best format for PS1 and Saturn games is BIN/CUE
